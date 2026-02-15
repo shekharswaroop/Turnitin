@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Turnitin | Professional Plagiarism Report Checker</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f5f7fb;
+        }
+
+        /* Navbar */
+        .navbar {
+            background-color: #0b1f3a;
+            color: white;
+            padding: 15px 40px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 14px;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(to right, #0b1f3a, #1f4e8c);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 16px;
+            width: 60%;
+            margin: auto;
+        }
+
+        /* Section */
+        .section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .section h2 {
+            color: #0b1f3a;
+            margin-bottom: 20px;
+        }
+
+        .features {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .feature-box {
+            background: white;
+            padding: 25px;
+            width: 250px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        /* Upload Card */
+        .card {
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            width: 500px;
+            margin: auto;
+        }
+
+        input[type="file"],
+        input[type="email"] {
+            width: 100%;
+            padding: 12px;
+            margin-top: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            background-color: #ff6b00;
+            color: white;
+            border: none;
+            padding: 12px;
+            width: 100%;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background-color: #e65c00;
+        }
+
+        .notice {
+            background-color: #eef4ff;
+            padding: 12px;
+            border-left: 4px solid #2a5298;
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+
+        .price {
+            font-size: 20px;
+            font-weight: bold;
+            color: green;
+            margin-bottom: 15px;
+        }
+
+        .success {
+            margin-top: 15px;
+            color: green;
+            display: none;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #0b1f3a;
+            color: white;
+        }
+    </style>
+
+    <script>
+        function submitReport() {
+            var file = document.getElementById("pdfFile");
+            var email = document.getElementById("email");
+
+            if(file.files.length === 0 || email.value === "") {
+                alert("Please upload a PDF and enter your email address.");
+            } else {
+                document.getElementById("successMessage").style.display = "block";
+            }
+        }
+    </script>
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <div class="navbar">
+        <h2>Turnitin</h2>
+        <div>
+            <a href="#">Features</a>
+            <a href="#">Pricing</a>
+            <a href="#">Support</a>
+        </div>
+    </div>
+
+    <!-- Hero -->
+    <div class="hero">
+        <h1>Professional Plagiarism Detection Service</h1>
+        <p>Ensure academic integrity with accurate similarity analysis and detailed plagiarism reports delivered securely to your email.</p>
+    </div>
+
+    <!-- About Section -->
+    <div class="section">
+        <h2>About Turnitin</h2>
+        <p>
+            Turnitin is a professional plagiarism report generation platform designed for students, researchers, and academic professionals.
+            Our system analyzes your uploaded document and provides a detailed similarity report to help you maintain originality and academic integrity.
+        </p>
+    </div>
+
+    <!-- Features Section -->
+    <div class="section">
+        <h2>Why Choose Us?</h2>
+        <div class="features">
+            <div class="feature-box">
+                <h4>Accurate Analysis</h4>
+                <p>Comprehensive similarity detection across multiple sources.</p>
+            </div>
+
+            <div class="feature-box">
+                <h4>Secure & Confidential</h4>
+                <p>Your documents remain private and are handled securely.</p>
+            </div>
+
+            <div class="feature-box">
+                <h4>Email Delivery</h4>
+                <p>Receive your complete plagiarism report within 8–10 hours.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Upload Section -->
+    <div class="section">
+        <div class="card">
+            <h3>Generate Your Report</h3>
+
+            <input type="file" id="pdfFile" accept="application/pdf">
+            <input type="email" id="email" placeholder="Enter your email address">
+
+            <div class="notice">
+                Your plagiarism report will be generated and delivered within <b>8–10 hours</b>.
+            </div>
+
+            <p class="price">Service Fee: ₹7100</p>
+
+            <button onclick="submitReport()">Submit & Generate Report</button>
+
+            <div id="successMessage" class="success">
+                ✅ Submission successful! Your report will be delivered within 8–10 hours.
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        © 2026 PlagiaGuard | Academic Integrity Solutions
+    </footer>
+
+</body>
+</html>
